@@ -1,0 +1,8 @@
+{
+  "name": "Battery Saathi - Lithium Battery Monitor",
+  "description": "ई-रिक्शा चालकों के लिए प्रोफेशनल लिथियम बैटरी साथी — सही चार्ज | सुरक्षित सफर",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

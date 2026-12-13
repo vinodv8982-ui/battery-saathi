@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.batterysaathi.lithium",
+      "sha256_cert_fingerprints": [
+        "01:0A:36:58:5C:1C:FA:D4:5C:8A:B7:70:9C:20:6E:C4:14:AB:DE:F0:4E:34:F2:B2:8A:38:00:16:9E:90:1F:A5",
+        "14:6D:E9:7F:0F:52:9C:73:1E:E6:00:94:81:A1:4F:8B:20:45:22:98:8E:50:BC:A6:8A:F1:CC:27:77:E7:B6:EC",
+        "34:C7:0A:D7:06:C8:1B:DB:46:C6:BB:4C:41:F9:D8:0F:AA:D1:CE:8D:05:63:97:DF:FB:99:70:6E:C2:FB:AC:6A"
+      ]
+    }
+  }
+]
